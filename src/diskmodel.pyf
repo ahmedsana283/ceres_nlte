@@ -1,0 +1,14 @@
+python module diskmodel
+  interface
+    subroutine data_init_wrapper(dist_to_earth)
+      real(8), intent(in) :: dist_to_earth
+    end subroutine data_init_wrapper
+    
+    subroutine data_calc_wrapper(R_star, Tgas, nelec, Ncol_rad, Ncol_vert, b, nlevs, levpop)
+      integer(4), intent(in) :: nlevs
+      real(8), intent(in) :: R_star, Tgas, nelec, Ncol_rad, Ncol_vert, b
+      real(8), intent(out) :: levpop(nlevs)
+    end subroutine data_calc_wrapper
+  end interface
+end python module diskmodel
+
