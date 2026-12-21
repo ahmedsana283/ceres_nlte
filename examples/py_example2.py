@@ -2,12 +2,10 @@ import diskmodel
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
-from scipy.constants import parsec, au
-import time
 
 
 ''' Initialize '''
-dist_to_earth = 19.44*parsec/au # [au] distance of the star to the earth
+dist_to_earth = 19.44 # [pc] distance of the star to the earth
 diskmodel.data_init_wrapper(dist_to_earth)
 
 
