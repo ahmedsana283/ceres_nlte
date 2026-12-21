@@ -20,7 +20,7 @@ module mod_interface
   
     open(unit=filelamda(4), file='in_lamda_CO.d')
 
-    d_earth = in1
+    d_earth = in1*pctoau
     call set_rad_field()
     
     ! setup for cooling
