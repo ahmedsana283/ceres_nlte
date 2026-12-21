@@ -20,8 +20,8 @@ in_radial_sed_dust.d : This is the radius scaling factor of dust SED. This is us
 
 examples:
 py_example.py:
-This is a standard example file that lists all the quantities that need to be supplied as inputs: 
-1. dist_to_earth in au : distance of the star to the earth
+This is a standard example file (for the beta Pic disk) that lists all the quantities that need to be supplied as inputs: 
+1. dist_to_earth in pc : distance of the star to the earth
 2. R_star in au : stellar distance at which calculations are performed
 3. Tgas in K : temperature
 4. nelec in cm-3 : electron density
