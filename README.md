@@ -23,16 +23,11 @@ py_example.py:
 This is a standard example file that lists all the quantities that need to be supplied as inputs: 
 1. dist_to_earth in au : distance of the star to the earth
 2. R_star in au : stellar distance at which calculations are performed
-
-Tgas in K : temperature
-
-nelec in cm-3 : electron density
-
-Ncol_rad in cm-3 : radial column density 
-
-Ncol_vert in cm-3 : vertical column density (can be same as radial column density)
-
-b in cm s-1 : Doppler broadening parameter or linewidth
+3. Tgas in K : temperature
+4. nelec in cm-3 : electron density
+5. Ncol_rad in cm-3 : radial column density 
+6. Ncol_vert in cm-3 : vertical column density (can be same as radial column density)
+7. b in cm s-1 : Doppler broadening parameter or linewidth
 
 Output:
 levpop : The code returns populations of 540 CO levels
