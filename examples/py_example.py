@@ -1,5 +1,4 @@
 import diskmodel
-import numpy as np
 
 ''' Initialize '''
 dist_to_earth = 19.44 # [pc] distance of the star to the earth
