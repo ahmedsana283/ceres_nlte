@@ -1,9 +1,8 @@
 import diskmodel
 import numpy as np
-from scipy.constants import parsec, au
 
 ''' Initialize '''
-dist_to_earth = 19.44*parsec/au # [au] distance of the star to the earth
+dist_to_earth = 19.44 # [pc] distance of the star to the earth
 diskmodel.data_init_wrapper(dist_to_earth)
 
 
